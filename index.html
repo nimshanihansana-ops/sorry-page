@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Just checking</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            width: 380px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        h3 {
+            color: #333;
+        }
+        label {
+            display: block;
+            margin: 10px 0;
+            cursor: pointer;
+            color: #555;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            border-radius: 6px;
+            background-color: #e0e0e0;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #d6d6d6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h3>Hey…! <br> "Baby...., did you rest well..? <br> Are you okay?</h3>
+
+    <form action="sorry.html">
+        <label>
+            <input type="radio" name="status" required>
+            I’m okay, just tired
+        </label>
+
+        <label>
+            <input type="radio" name="status">
+            Not feeling well
+        </label>
+
+        <label>
+            <input type="radio" name="status">
+            Need some space
+        </label>
+
+        <button type="submit">Continue</button>
+    </form>
+</div>
+
+</body>
+</html>
